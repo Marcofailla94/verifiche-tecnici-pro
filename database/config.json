@@ -1,0 +1,65 @@
+{
+  "tecnici": [
+    "AMARA",
+    "CALABRESE",
+    "CIRILLO",
+    "DI PERNA",
+    "FARRUGGIA",
+    "MOLLE",
+    "PUGLIESE",
+    "SABBIONI",
+    "STURCHIO"
+  ],
+  "presidi": [
+    "sconosciuto"
+  ],
+  "tipologie": [
+    "NON REPERIBILE/NON FORMULATO",
+    "PREVENTIVA",
+    "PREVENTIVA REFRIGERAZIONE E ECOGRAFI",
+    "TOTALE GIORNALIERO",
+    "VSE",
+    "VSE SISTEMI"
+  ],
+  "gruppi": {
+    "Funzionale 1": [
+      "Aspiratore",
+      "Frigoriferi",
+      "Congelatori",
+      "Monitor Nibp",
+      "Pulsossimetri",
+      "Elettrocardiografi",
+      "Incubatori E Stufe Essicatrici",
+      "Monitor Fetale",
+      "Piastra Riscaldante",
+      "Scaldasacche",
+      "Cpap",
+      "Sfigmomanometro",
+      "Telemetria Ecg"
+    ],
+    "Funzionale 2": [
+      "Monitor Multiparametrici",
+      "Defibrillatori",
+      "Centrifughe",
+      "Lampade Scialitiche",
+      "Fototerapia Pediatrica",
+      "Incubatore A Co2",
+      "Riscaldatore Radiante",
+      "Ultrasuoni"
+    ],
+    "Funzionale 3": [
+      "Elettrobisturi",
+      "Pompe Infusione E Siringa",
+      "Bilancie",
+      "Ventilatori Polmonari/Anestesia",
+      "Ecografi (Punti X N° Sonde)",
+      "Riscaldatore Radiante E Fototerapia"
+    ],
+    "Funzionale 4": [
+      "Bilance Pesa Persone Dialisi (Letti/Poltrone)",
+      "Incubatrici E Isole Neonatali",
+      "Cappe A Flusso",
+      "Laser"
+    ]
+  }
+}
